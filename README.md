@@ -1,11 +1,14 @@
 # Cypress Landscape | Joliet, Illinois
 
-Static HTML for GitHub Pages. Open index.html locally to preview. No build step is required.
+Open index.html to preview locally. Run `node build.mjs` to check homepage links and generate the deployable site in dist/. This directory is regenerated on every build. Add new photos and other assets to the files list in build.mjs before linking them.
 
-- index.html is the temporary homepage.
-- thank-you.html is reserved for successful estimate requests.
-- css/custom.css holds shared styles.
-- js/utils.js and js/leads.js are placeholders. No form submissions are enabled.
-- images/ holds site photos and branding.
+## Cloudflare Pages preview
 
-Publish from main at the repository root. Configure the confirmed custom domain in Pages settings and verify DNS and HTTPS. Remove noindex from the homepage when the finished site is ready for search engines.
+Connect ghostc18/Joliet-Landscaping with the production branch main, no framework preset, build command `node build.mjs` and output directory `dist`. Test the assigned pages.dev address before connecting a domain. Check the service links, project checklist, image and missing-page navigation on mobile and desktop.
+
+## Launch checklist
+
+- Confirm domain ownership and retain any existing email DNS records.
+- Confirm service descriptions, contact method and gallery images with Cypress.
+- Keep the thank-you page out of the build until a working form is connected.
+- Verify HTTPS and the preferred hostname before removing noindex from the homepage.
