@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<script src="https://www.google.com/recaptcha/api.js?render=YOUR_RECAPTCHA_SITE_KEY"></script>
 <link rel="stylesheet" href="./css/custom.css">
 </head>
 <body id="top">
@@ -51,6 +52,13 @@
 <input type="hidden" name="service_id" value="service_xgvc5pa">
 <input type="hidden" name="template_id" value="template_7f7aqwc">
 <input type="hidden" name="user_id" value="EisHia78uRV6zncJE">
+<!-- Honeypot field (hidden from humans) -->
+<div class="form-row honeypot" aria-hidden="true">
+<label for="website">Website</label>
+<input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+</div>
+<!-- reCAPTCHA v3 token -->
+<input type="hidden" id="recaptcha-token" name="g-recaptcha-response">
 <div class="form-row">
 <label for="name">Name <span aria-hidden="true">*</span></label>
 <input type="text" id="name" name="name" required>

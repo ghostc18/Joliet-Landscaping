@@ -1,14 +1,25 @@
 // Shared site utilities
 
-// Quote form handling with EmailJS
+// Quote form handling with EmailJS + reCAPTCHA v3 + honeypot
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('quote-form-element');
   const note = document.querySelector('.form-note');
+  const recaptchaInput = document.getElementById('recaptcha-token');
+  const honeypotInput = document.getElementById('website');
 
   if (!form) return;
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+
+    // Honeypot check - if filled, it's likely a bot
+    if (honeypotInput && honeypotInput.value.trim() !== '') {
+      // Silently succeed but don't actually submit
+      note.textContent = 'Thanks! We\'ll be in touch within 24 hours.';
+      note.classList.add('success');
+      form.reset();
+      return;
+    }
 
     const btn = form.querySelector('button[type="submit"]');
     const originalText = btn.textContent;
@@ -16,6 +27,17 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.disabled = true;
     note.textContent = '';
     note.className = 'form-note';
+
+    // Get reCAPTCHA v3 token
+    let recaptchaToken = '';
+    if (typeof grecaptcha !== 'undefined') {
+      try {
+        recaptchaToken = await grecaptcha.execute('YOUR_RECAPTCHA_SITE_KEY', { action: 'submit' });
+        recaptchaInput.value = recaptchaToken;
+      } catch (err) {
+        console.warn('reCAPTCHA failed:', err);
+      }
+    }
 
     const formData = new FormData(form);
     const data = Object.fromEntries(formData.entries());

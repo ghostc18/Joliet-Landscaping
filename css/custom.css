@@ -53,6 +53,11 @@ summary{cursor:pointer;font-size:19px}
 .form-note{font-size:14px;text-align:center;min-height:20px}
 .form-note.success{color:#1a7f37}
 .form-note.error{color:var(--red)}
+
+/* Honeypot - hidden from humans, visible to bots */
+.honeypot{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+.honeypot input{display:none}
+
 @media(max-width:850px){
 header{flex-wrap:wrap;gap:16px;padding-block:15px}
 nav{order:3;width:100%;justify-content:space-around}
