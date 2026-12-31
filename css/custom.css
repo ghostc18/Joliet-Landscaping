@@ -1,1 +1,47 @@
-/* Shared site styles */
+*{box-sizing:border-box}
+:root{--ink:#153e32;--cream:#f8f6ed;--pad:6vw}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+header,footer,nav,.logo,#about{display:flex;align-items:center;justify-content:space-between}
+header,footer{padding:20px var(--pad)}
+.logo{font: bold 32px/.98 Georgia;letter-spacing:-1.5px;gap:6px}
+small,.label{display:block;text-transform:uppercase;font: bold 11px/1.5 Arial;letter-spacing:.22em}
+small{letter-spacing:.29em;margin-top:5px;font-size:10px}
+nav{gap:3vw;font-size:15px}
+nav a:hover,footer a:hover{text-decoration:underline}
+.btn{display:inline-block;border-radius:50px;background:var(--ink);color:white;padding:14px 25px;font-size:15px;font-weight:bold;word-spacing:2px}
+.btn:hover{background:#426044}
+section{padding:6vw var(--pad)}
+.hero{display:grid;grid-template-columns:46% 54%;padding:0;background:#eeeede}
+.hero img{width:100%;height:100%;object-fit:cover;min-height:0}
+.intro{align-self:center;padding:5vw 2vw 5vw var(--pad)}
+.label{display:flex;align-items:center;gap:13px}
+.label:before{content:"";width:35px;height:2px;background:#bb8541}
+h1,h2,h3{font:normal 4vw/1.05 Georgia,serif;letter-spacing:-.045em;margin:18px 0}
+h1{font-size:6.55vw;margin:26px 0}
+em{color:#507047}
+p{max-width:44ch;font-size:clamp(16px,1.3vw,21px);opacity:.88}
+.intro p{margin:0 0 30px;max-width:39ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:45px}
+article{border-top:1px solid #aac0aa;padding-top:26px}
+article svg{width:52px;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round}
+h3{font-size:clamp(26px,2.35vw,48px)}
+article p{font-size:17px}
+#work{background:#e6eadb}
+#estimate{background:var(--ink);color:var(--cream)}
+details{border-bottom:1px solid #ffffff55;padding:16px 0;max-width:720px}
+summary{cursor:pointer;font-size:19px}
+@media(max-width:850px){
+header{flex-wrap:wrap;gap:16px;padding-block:15px}
+nav{order:3;width:100%;justify-content:space-around}
+.logo{font-size:25px}.logo svg{width:36px}small{font-size:8px}
+header .btn{font-size:13px;padding:11px 14px}
+.hero,.grid,#about{display:block}
+.hero img{display:block;aspect-ratio:1.65;height:auto}
+section,.intro{padding:48px var(--pad)}
+h1{font-size:min(14vw,84px);margin:18px 0}
+h2{font-size:38px}
+article{margin-top:28px}
+footer{font-size:13px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
