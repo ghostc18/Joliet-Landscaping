@@ -1,6 +1,6 @@
 // Shared site utilities
 
-// Quote form handling with EmailJS + reCAPTCHA v3 + honeypot
+// Quote form handling: posts to Cloudflare Worker (reCAPTCHA v3 verification + EmailJS forwarding)
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('quote-form-element');
   const note = document.querySelector('.form-note');
@@ -49,12 +49,14 @@ document.addEventListener('DOMContentLoaded', () => {
         body: JSON.stringify(data)
       });
 
-      if (response.ok) {
+      const result = await response.json();
+
+      if (response.ok && result.success) {
         note.textContent = 'Thanks! We\'ll be in touch within 24 hours.';
         note.classList.add('success');
         form.reset();
       } else {
-        throw new Error('Submission failed');
+        throw new Error(result.error || 'Submission failed');
       }
     } catch (err) {
       note.textContent = 'Something went wrong. Please try again or call us directly.';
