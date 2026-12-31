@@ -1,4 +1,4 @@
-# Joliet landscaping website
+# Cypress Landscape | Joliet, Illinois
 
 Static HTML for GitHub Pages. Open index.html locally to preview. No build step is required.
 
