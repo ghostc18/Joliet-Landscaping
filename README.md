@@ -2,9 +2,9 @@
 
 Open index.html to preview locally. Run `node build.mjs` to check homepage links and generate the deployable site in dist/. This directory is regenerated on every build. Add new photos and other assets to the files list in build.mjs before linking them.
 
-## Cloudflare Pages preview
+## Preview
 
-Connect ghostc18/Joliet-Landscaping with the production branch main, no framework preset, build command `node build.mjs` and output directory `dist`. Test the assigned pages.dev address before connecting a domain. Check the service links, project checklist, image and missing-page navigation on mobile and desktop.
+GitHub Pages serves the repository root. The optional static build is independent of the host. Porkbun manages domain registration.
 
 ## Launch checklist
 
