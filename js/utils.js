@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let recaptchaToken = '';
     if (typeof grecaptcha !== 'undefined') {
       try {
-        recaptchaToken = await grecaptcha.execute('YOUR_RECAPTCHA_SITE_KEY', { action: 'submit' });
+        recaptchaToken = await grecaptcha.execute('6Le97FUuAAAAAAqtWCl9xNE5BLKgjLEPjTLiRTnL', { action: 'submit' });
         recaptchaInput.value = recaptchaToken;
       } catch (err) {
         console.warn('reCAPTCHA failed:', err);

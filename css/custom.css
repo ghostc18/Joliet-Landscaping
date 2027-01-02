@@ -54,6 +54,19 @@ summary{cursor:pointer;font-size:19px}
 .form-note.success{color:#1a7f37}
 .form-note.error{color:var(--red)}
 
+/* Project Gallery */
+#work{background:#e6eadb}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:30px}
+.project{position:relative;border-radius:10px;overflow:hidden;background:white;box-shadow:0 4px 12px rgba(21,62,50,0.08);transition:transform .2s ease,box-shadow .2s ease}
+.project:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(21,62,50,0.15)}
+.project img{width:100%;height:220px;object-fit:cover;display:block}
+.project-info{padding:16px}
+.project-info h3{margin:0 0 8px;font:normal 1.4rem/1.2 var(--font-serif);color:var(--ink)}
+.project-tag{display:inline-block;font-size:12px;font-weight:500;color:var(--red);background:#fee; padding:4px 10px;border-radius:50px;text-transform:uppercase;letter-spacing:.08em}
+.gallery-note{text-align:center;margin-top:30px;color:var(--ink);opacity:.7}
+.gallery-note a{color:var(--red);font-weight:500}
+.gallery-note a:hover{text-decoration:underline}
+
 /* Honeypot - hidden from humans, visible to bots */
 .honeypot{position:absolute;left:-9999px;opacity:0;pointer-events:none}
 .honeypot input{display:none}
