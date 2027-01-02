@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 const root = dirname(fileURLToPath(import.meta.url));
 const output = join(root, 'dist');
 const stage = mkdtempSync(join(root, '.preview-'));
-const files = ['index.html', '404.html', 'css/custom.css', 'images/garden.svg', 'images/logo.webp', 'images/projects/lawn-1.jpg', 'images/projects/lawn-2.jpg', 'images/projects/landscape-1.jpg', 'images/projects/landscape-2.jpg', 'images/projects/hardscape-1.jpg', 'images/projects/hardscape-2.jpg'];
+const files = ['index.html', '404.html', 'css/custom.css', 'images/garden.svg', 'images/logo.webp', 'images/projects/lawn-1.jpg', 'images/projects/lawn-2.jpg', 'images/projects/landscape-1.jpg', 'images/projects/landscape-2.jpg', 'images/projects/hardscape-1.jpg', 'images/projects/hardscape-2.jpg', 'js/utils.js'];
 
 for (const file of files) {
   const target = join(stage, file);

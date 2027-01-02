@@ -1,6 +1,6 @@
 // Shared site utilities
 
-// Quote form handling: posts to Cloudflare Worker (reCAPTCHA v3 verification + EmailJS forwarding)
+// Quote form handling: posts directly to EmailJS API
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('quote-form-element');
   const note = document.querySelector('.form-note');
@@ -42,11 +42,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const formData = new FormData(form);
     const data = Object.fromEntries(formData.entries());
 
+    // Extract EmailJS config and template params
+    const { service_id, template_id, user_id, 'g-recaptcha-response': recaptcha, website, ...templateParams } = data;
+
     try {
-      const response = await fetch(form.action, {
+      const response = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
+        body: JSON.stringify({
+          service_id,
+          template_id,
+          user_id,
+          template_params: templateParams
+        })
       });
 
       const result = await response.json();
