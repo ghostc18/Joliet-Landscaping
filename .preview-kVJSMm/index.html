@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Cypress Landscape | Lawn Care &amp; Landscaping in Joliet, IL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<script src="https://www.google.com/recaptcha/api.js?render=6Le97FUuAAAAAAqtWCl9xNE5BLKgjLEPjTLiRTnL"></script>
+<link rel="stylesheet" href="./css/custom.css">
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top"><img src="./images/logo.webp" alt="" width="80" height="80" aria-hidden="true"></a>
+<nav><a href="#services">Services</a><a href="#work">Project Gallery</a><a href="#about">About us</a></nav>
+<a class="btn" href="#quote-form">Get an inquiry today!</a>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="label">Joliet, Illinois</div>
+<h1>Yard work?<br><em>We’ve got it.</em></h1>
+<p>We mow lawns, clean up flower beds and build patios for homeowners and small businesses in Joliet.</p>
+<a class="btn" href="#services">See what we do ↓</a>
+</div>
+<img src="./images/garden.svg" alt="Illustration of cypress trees, a curved stone path and a garden beside a modern home">
+</section>
+<section id="services"><h2>What do you need done?</h2>
+<div class="grid">
+<article><svg viewBox="0 0 60 60"><path d="M4 51H56M18 51Q17 31 6 24Q23 28 26 43Q19 22 31 6Q30 28 35 37Q39 22 55 18Q42 32 42 51"/></svg><h3>Lawn maintenance</h3><p>We mow, trim the edges and clean up the clippings. That's one less job on your weekend list.</p></article>
+<article><svg viewBox="0 0 60 60"><path d="M30 54V24M30 40Q5 41 7 15Q29 16 30 40M30 31Q30 6 54 6Q54 30 30 31M13 54Q30 45 47 54"/></svg><h3>Landscaping</h3><p>We pull weeds, spread fresh mulch and plant shrubs by your front porch or storefront.</p></article>
+<article><svg viewBox="0 0 60 60"><path d="M5 15H55V51H5ZM5 27H55M5 39H55M23 15V27M40 27V39M23 39V51"/></svg><h3>Hardscaping</h3><p>Need a path to the front door or a patio out back? We build walkways, patios and retaining walls.</p></article>
+</div>
+</section>
+<section id="work"><h2>Project Gallery</h2>
+<div class="gallery" id="project-gallery">
+  <article class="project" data-category="lawn">
+    <img src="./images/projects/project-1.jpg" alt="Front yard lawn maintenance in Joliet" loading="lazy">
+    <div class="project-info">
+      <h3>Front Yard Lawn Care</h3>
+      <span class="project-tag">Lawn Care</span>
+    </div>
+  </article>
+  <article class="project" data-category="landscaping">
+    <img src="./images/projects/project-2.jpg" alt="Front yard landscaping in Joliet" loading="lazy">
+    <div class="project-info">
+      <h3>Front Yard Bed Refresh</h3>
+      <span class="project-tag">Landscaping</span>
+    </div>
+  </article>
+  <article class="project" data-category="hardscaping">
+    <img src="./images/projects/project-3.jpg" alt="Drainage installation in Joliet" loading="lazy">
+    <div class="project-info">
+      <h3>Drainage Installation</h3>
+      <span class="project-tag">Hardscaping</span>
+    </div>
+  </article>
+</div>
+</section>
+</section>
+<section id="about"><h2>Cypress Landscape</h2><p>We’re a local crew based in Joliet. Some folks need the grass cut every week. Others want to redo the beds outside their shop. We handle both.</p></section>
+
+<section id="quote-form">
+<div class="label">Request a quote</div>
+<h2>Get your free estimate</h2>
+<p>Fill out the form below and we'll get back to you within 24 hours.</p>
+<form action="https://api.emailjs.com/api/v1.0/email/send" method="POST" id="quote-form-element">
+<input type="hidden" name="service_id" value="service_xgvc5pa">
+<input type="hidden" name="template_id" value="template_7f7aqwc">
+<input type="hidden" name="user_id" value="EisHia78uRV6zncJE">
+<!-- Honeypot field (hidden from humans) -->
+<div class="form-row honeypot" aria-hidden="true">
+<label for="website">Website</label>
+<input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+</div>
+<!-- reCAPTCHA v3 token -->
+<input type="hidden" id="recaptcha-token" name="g-recaptcha-response">
+<div class="form-row">
+<label for="name">Name <span aria-hidden="true">*</span></label>
+<input type="text" id="name" name="name" required>
+</div>
+<div class="form-row">
+<label for="email">Email <span aria-hidden="true">*</span></label>
+<input type="email" id="email" name="email" required>
+</div>
+<div class="form-row">
+<label for="phone">Phone <span aria-hidden="true">*</span></label>
+<input type="tel" id="phone" name="phone" required>
+</div>
+<div class="form-row">
+<label for="address">Property Address <span aria-hidden="true">*</span></label>
+<input type="text" id="address" name="address" placeholder="Street, City, ZIP" required>
+</div>
+<div class="form-row">
+<label for="service">Service needed <span aria-hidden="true">*</span></label>
+<select id="service" name="service" required>
+<option value="">Select a service</option>
+<option value="lawn">Lawn maintenance</option>
+<option value="landscaping">Landscaping</option>
+<option value="hardscaping">Hardscaping</option>
+<option value="multiple">Multiple services</option>
+</select>
+</div>
+<div class="form-row">
+<label for="details">Details about the job</label>
+<textarea id="details" name="details" rows="4" placeholder="Describe what you need done — rough measurements, timeline, any special considerations..."></textarea>
+</div>
+<button type="submit" class="btn">Schedule a consultation</button>
+<p class="form-note" aria-live="polite"></p>
+</form>
+</section>
+
+<footer>
+<a class="logo" href="#top"><img src="./images/logo.webp" alt="" width="100" height="100" aria-hidden="true"></a>
+<p>Cypress Landscape · Joliet, IL <a href="#top">Back to top ↑</a></p>
+</footer>
+</body>
+</html>
